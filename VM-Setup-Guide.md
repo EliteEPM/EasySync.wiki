@@ -21,7 +21,7 @@ $ python
 ***
 
 ### First time credentials setup
-We are using the dot-env library to create a local .env named `creds.env`. This saves the hassle of accessing/modifying OS level environment variables as persistence. We mainly use load and set functionalities from this library. [Click to go to dot-env repo](https://github.com/motdotla/dotenv)
+We are using the dot-env library to create a local .env named `creds.env`. This saves the hassle of accessing/modifying OS level environment variables as well as persistence. We mainly use load and set functionalities from this library. [Click to go to dot-env repo](https://github.com/motdotla/dotenv)
 
 The code includes a script named as `runthisfirst.py` to assist in setting up the credentials. These credentials are then used to login to Anaplan. Use the included script or set up a `creds.env` yourself
 ```bash
