@@ -48,4 +48,5 @@ Input yes if the details are correct. Entering no will take you back to the sele
 > Successfully validated with Anaplan
 > Credentials saved in local file!
 ```
-This means the credentials input are valid and we are able to generate the token for Anaplan login. The VM setup is now complete!
+This means the credentials input are valid and we are able to generate the token for Anaplan login. Setup additional methods if required. If credentials expire, this script can be run again to update the environment.  
+The VM setup is now complete!
