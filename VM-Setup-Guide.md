@@ -4,14 +4,17 @@
 
 1. VM configured with root access, this guide will use an Ubuntu VM
 1. SSH into the VM using the root user via an IDE of your choice
-1. Create a folder to host the code and cd into the directory
-1. Copy the latest release of this repository into the folder and extract it
 1. [Optional] Set up a Python venv
-1. Open the terminal and run the following
+1. Create a folder to host the code then
+```bash
+cd folder_name
+git clone "https://github.com/EliteEPM/EasySync"
+```
+5. Open the terminal and run the following
 ```bash
 $ pip install -r requirements.txt
 ```
-7. Test that the Anaplan library is working correctly. There should be no errors
+6. Test that the Anaplan library is working correctly. There should be no errors
 ```bash
 $ python
 >>> from anaplan import AnaplanAuth
