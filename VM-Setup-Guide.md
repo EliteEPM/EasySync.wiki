@@ -1,4 +1,4 @@
-## Step by Step Guide on how to setup from scratch
+## Step by Step Guide on VM configurations
 
 ### VM Setup steps
 
@@ -25,27 +25,27 @@ We are using the dot-env library to create a local .env named `creds.env`. This 
 
 The code includes a script named as `runthisfirst.py` to assist in setting up the credentials. These credentials are then used to login to Anaplan. Use the included script or set up a `creds.env` yourself
 ```bash
-python runthisfirst.py
-Choose an authentication method:
-1. Basic Authentication
-2. Certificate Authentication
-3. OAuth Device Code Authentication
-Enter your choice (1/2/3): 
+$ python runthisfirst.py
+> Choose an authentication method:
+> 1. Basic Authentication
+> 2. Certificate Authentication
+> 3. OAuth Device Code Authentication
+> Enter your choice (1/2/3): 
 ```
 Enter the desired authentication method. We enter 1 here for basic authentication
 ```bash
-Enter your choice (1/2/3): 1
-Enter your username: username@company.com
-Enter your password: Password123
-Basic authentication with username 'username@company.com' and password 'Password123'
-Is this information correct? (yes/no): 
+> Enter your choice (1/2/3): 1
+> Enter your username: username@company.com
+> Enter your password: Password123
+> Basic authentication with username 'username@company.com' and password 'Password123'
+> Is this information correct? (yes/no): 
 ```
 Input yes if the details are correct. Entering no will take you back to the selected dialog box
 ```bash
-Basic authentication with username 'username@company.com' and password 'Password123'
-Is this information correct? (yes/no): yes
-Attempting authentication...
-Successfully validated with Anaplan
-Credentials saved in local file!
+> Basic authentication with username 'username@company.com' and password 'Password123'
+> Is this information correct? (yes/no): yes
+> Attempting authentication...
+> Successfully validated with Anaplan
+> Credentials saved in local file!
 ```
 This means the credentials input are valid and we are able to generate the token for Anaplan login. The VM setup is now complete!
