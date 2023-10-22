@@ -1,4 +1,4 @@
-<p align="left">
+<p align="center">
 	<img width="350px" src="https://github.com/EliteEPM/EasySync/blob/main/repo_images/Easy%20Sync%20Logo.png">
 </p>
 
