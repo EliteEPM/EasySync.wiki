@@ -18,12 +18,12 @@
 
 **Line Item**|**Formula**|**Explanation**
 :-----:|:-----:|:-----:
-Month| | This is the month that the file is requested for (Optional)
-Request file?| | User checks this boolean from NUX to kick off the integration
-File Requested?| | EasySync confirms that the request has been received and user receives visual confirmation
-File downloaded?| | EasySync confirms that the file API is triggered and the file is downloaded from source system
-File Uploaded and processing?| | EasySync confirms that it has uploaded the file into Anaplan and is running the process
-Date and time| | Line item that EasySync updates after each successful run with the latest run time
+Month|`<User Input>`| This is the month that the file is requested for (Optional)
+Request file?|`<User Input>`| User checks this boolean from NUX to kick off the integration
+File Requested?|`<EasySync Input>`| EasySync confirms that the request has been received and user receives visual confirmation
+File downloaded?|`<EasySync Input>`| EasySync confirms that the file API is triggered and the file is downloaded from source system
+File Uploaded and processing?|`<EasySync Input>` | EasySync confirms that it has uploaded the file into Anaplan and is running the process
+Date and time|`<EasySync Input>` | Line item that EasySync updates after each successful run with the latest run time
 DCA Write|NOT File Requested? AND ISNOTBLANK(Month)| Stops multiple requests from being submitted, and enforces the query parameter (in this case the Month selection) Apply as a write driver on the Request file? line item
 Status|IF Request file? AND NOT File Requested? AND NOT File downloaded? AND NOT 'File Uploaded and processing?' THEN Request received by Server ELSE IF Request file? AND File Requested? AND NOT File downloaded? AND NOT 'File Uploaded and processing?' THEN Downloading File ELSE IF Request file? AND File Requested? AND File downloaded? AND NOT 'File Uploaded and processing?' THEN File Downloaded, beginning Upload ELSE IF Request file? AND File Requested? AND File downloaded? AND 'File Uploaded and processing?' THEN File Processed ELSE Awaiting request| A text message explaining to the user which stage is currently working
 Progress|IF Request file? AND NOT File Requested? AND NOT File downloaded? AND NOT 'File Uploaded and processing?' THEN 0.1 ELSE IF Request file? AND File Requested? AND NOT File downloaded? AND NOT 'File Uploaded and processing?' THEN 0.35 ELSE IF Request file? AND File Requested? AND File downloaded? AND NOT 'File Uploaded and processing?' THEN 0.7 ELSE IF Request file? AND File Requested? AND File downloaded? AND 'File Uploaded and processing?' THEN 1 ELSE 0| A number explaining to the user which stage is currently working in terms of percentage. File Request is hardcoded to 35%, File downloaded to 70% and fully completed is 100%
