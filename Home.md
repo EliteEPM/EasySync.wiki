@@ -32,3 +32,5 @@ If your Anaplan project requires that integrations be run on demand to Anaplan a
 in this wiki, we cover the following setup guides:
 
 1. [VM Setup](https://github.com/EliteEPM/EasySync/wiki/VM-Setup-Guide)
+2. [Anaplan Setup](https://github.com/EliteEPM/EasySync/wiki/Anaplan-Setup-Guide)
+3. [Understanding `run.py`](https://github.com/EliteEPM/EasySync/wiki/Understanding-the-run.py-script)
