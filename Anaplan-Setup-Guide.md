@@ -14,7 +14,7 @@
 ![image](https://github.com/EliteEPM/EasySync/assets/146175575/01fd4e31-ba44-4c1f-bb10-6a889ef7ec7b)
 
 
-3. Formulas
+**3. Formulas**
 
 **Line Item**|**Formula**|**Explanation**
 :-----:|:-----:|:-----:
@@ -31,7 +31,7 @@ Success %|Integration History.Success Int[SELECT: History.All] / Integration His
 Failure %|1 - Success %| Optional line items if integration long term monitoring is configured
 
 
-4. Create a Saved View in the Control Integration module
+**4. Create a Saved View in the Control Integration module**
 
 We will use this view to read the data from Anaplan via transactional APIs
 
@@ -39,7 +39,7 @@ We will use this view to read the data from Anaplan via transactional APIs
 
 
 
-5. NUX Setup
+**5. NUX Setup**
 
 
 <img width="1674" alt="SCR-20231030-oqch" src="https://github.com/EliteEPM/EasySync/assets/146175575/97189180-5bd9-4623-8541-a11d8c3802c5">
