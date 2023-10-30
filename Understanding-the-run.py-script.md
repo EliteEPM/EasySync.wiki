@@ -155,3 +155,4 @@ while True:
     sleep(5)
 ```
 
+Use this section along with the [examples](https://github.com/EliteEPM/EasySync/tree/main#usage) section to modify the code as necessary
