@@ -24,5 +24,6 @@ Explanation of line items
 * DCA Write: Stops multiple requests from being submitted, and enforces the query parameter (in this case the Month selection)
 * Status: A text message explaining to the user which stage is currently working
 * Progress: A number explaining to the user which stage is currently working in terms of percentage. File Request is hardcoded to 35%, File downloaded to 70% and fully completed is 100%
+* Success % and Failure %: Optional line items if integration long term monitoring is configured
 
 
