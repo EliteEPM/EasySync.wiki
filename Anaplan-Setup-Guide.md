@@ -42,7 +42,9 @@ We will use this view to read the data from Anaplan via transactional APIs. Name
 ### NUX Setup  
 
 
-<img width="1674" alt="SCR-20231030-oqch" src="https://github.com/EliteEPM/EasySync/assets/146175575/97189180-5bd9-4623-8541-a11d8c3802c5">
+<img width="1674" alt="SCR-20231030-oqch" src="https://github.com/EliteEPM/EasySync/assets/146175575/97189180-5bd9-4623-8541-a11d8c3802c5"> 
+ 
+
 
 
 Anaplan setup is now complete!
