@@ -24,9 +24,12 @@ File Requested?| | EasySync confirms that the request has been received and user
 File downloaded?| | EasySync confirms that the file API is triggered and the file is downloaded from source system
 File Uploaded and processing?| | EasySync confirms that it has uploaded the file into Anaplan and is running the process
 Date and time| | Line item that EasySync updates after each successful run with the latest run time
-DCA Write|NOT File Requested? AND ISNOTBLANK(Month)| Stops multiple requests from being submitted, and enforces the query parameter (in this case the Month selection)
+DCA Write|NOT File Requested? AND ISNOTBLANK(Month)| Stops multiple requests from being submitted, and enforces the query parameter (in this case the Month selection) Apply as a write driver on the Request file? line item
 Status|IF Request file? AND NOT File Requested? AND NOT File downloaded? AND NOT 'File Uploaded and processing?' THEN Request received by Server ELSE IF Request file? AND File Requested? AND NOT File downloaded? AND NOT 'File Uploaded and processing?' THEN Downloading File ELSE IF Request file? AND File Requested? AND File downloaded? AND NOT 'File Uploaded and processing?' THEN File Downloaded, beginning Upload ELSE IF Request file? AND File Requested? AND File downloaded? AND 'File Uploaded and processing?' THEN File Processed ELSE Awaiting request| A text message explaining to the user which stage is currently working
 Progress|IF Request file? AND NOT File Requested? AND NOT File downloaded? AND NOT 'File Uploaded and processing?' THEN 0.1 ELSE IF Request file? AND File Requested? AND NOT File downloaded? AND NOT 'File Uploaded and processing?' THEN 0.35 ELSE IF Request file? AND File Requested? AND File downloaded? AND NOT 'File Uploaded and processing?' THEN 0.7 ELSE IF Request file? AND File Requested? AND File downloaded? AND 'File Uploaded and processing?' THEN 1 ELSE 0| A number explaining to the user which stage is currently working in terms of percentage. File Request is hardcoded to 35%, File downloaded to 70% and fully completed is 100%
-Success %|Integration History.Success Int[SELECT| Optional line items if integration long term monitoring is configured
+Success %|Integration History.Success Int[SELECT: History.All] / Integration History.Int[SELECT: History.All]| Optional line items if integration long term monitoring is configured
 Failure %|1 - Success %| Optional line items if integration long term monitoring is configured
 
+4. NUX Setup
+
+<img width="1674" alt="SCR-20231030-oqch" src="https://github.com/EliteEPM/EasySync/assets/146175575/97189180-5bd9-4623-8541-a11d8c3802c5">
