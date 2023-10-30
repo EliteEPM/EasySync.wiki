@@ -13,18 +13,6 @@
 
 ![image](https://github.com/EliteEPM/EasySync/assets/146175575/01fd4e31-ba44-4c1f-bb10-6a889ef7ec7b)
 
-Explanation of line items
-
-* Month: This is the month that the file is requested for (Optional)
-* Request File?: User checks this boolean from NUX to kick off the integration
-* File Requested?: EasySync confirms that the request has been received and user receives visual confirmation
-* File Downloaded?: EasySync confirms that the file API is triggered and the file is downloaded from source system
-* File Uploaded and Processing?: EasySync confirms that it has uploaded the file into Anaplan and is running the process
-* Date and Time: Line item that EasySync updates after each successful run with the latest run time
-* DCA Write: Stops multiple requests from being submitted, and enforces the query parameter (in this case the Month selection)
-* Status: A text message explaining to the user which stage is currently working
-* Progress: A number explaining to the user which stage is currently working in terms of percentage. File Request is hardcoded to 35%, File downloaded to 70% and fully completed is 100%
-* Success % and Failure %: Optional line items if integration long term monitoring is configured
 
 3. Formulas
 
