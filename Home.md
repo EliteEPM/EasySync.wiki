@@ -20,7 +20,7 @@ EasySync is a Free and Open Source software (under the MIT License) by Elite EPM
 * Uses Anaplan transactional APIs to instantly trigger integrations
 * As the project is in Python, with some API knowledge of the source system, any data can be integrated
 * Clone this repository and use git for version control
-* Error logs are correctly captured by default and can be uploaded to an S3 bucket. With the help of transactional APIs all the error logs links are updated can then be tracked on Anaplan
+* Error logs are correctly captured by default and can be uploaded to an S3 bucket. With the help of transactional APIs all the error logs links are updated and can then be tracked on Anaplan
 
 ### Who should use this?
 If your Anaplan project requires that integrations be run on demand to Anaplan and you are unable to use Anaplan CloudWorks. Python and terminal/command prompt basic knowledge is a must. Also you need to know how to use APIs and to write API calls in Python, to pull in files from customer data sources
