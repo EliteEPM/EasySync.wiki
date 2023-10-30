@@ -79,6 +79,8 @@ The rest of the code repeats indefinitely and performs the following steps. As s
 
 After uploading the file and triggering the provided process, it first uses the monitor function to save error logs into the log folder then it uses transactional APIs to flip off the booleans it earlier marked true and also updates the `Date and time` line item to inform the last run time.
 
+There are comments inline with the code to explain specifically step by step what occurs
+
 ```python
 # begin neverending loop
 while True:
