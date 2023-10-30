@@ -33,13 +33,13 @@ Failure %|1 - Success %| Optional line items if integration long term monitoring
 
 **4. Create a Saved View in the Control Integration module**
 
-We will use this view to read the data from Anaplan via transactional APIs
+We will use this view to read the data from Anaplan via transactional APIs. Name this saved view as `Integration View`
 
 <img width="445" alt="image" src="https://github.com/EliteEPM/EasySync/assets/146175575/0d39e4bc-9679-4e25-bc9e-80dca830c97d">
 
 
 
-**5. NUX Setup**
+### NUX Setup
 
 
 <img width="1674" alt="SCR-20231030-oqch" src="https://github.com/EliteEPM/EasySync/assets/146175575/97189180-5bd9-4623-8541-a11d8c3802c5">
