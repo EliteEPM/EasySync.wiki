@@ -18,7 +18,7 @@ from anaplan import AnaplanAuth, AnaplanModel
 
 #### Login object
 
-Usage of the `anaplan` library requires creating a login object. This object is a class encapsulating the token object and useful functions to refresh the token and look at its expiry time. Commenting code means Python ignores the section within the comment. So depending on which type of authentication you want to use, remove the #. Below we have uncommented basic authentication only
+Usage of the `anaplan` library requires creating a login object. This object is a class encapsulating the token object and useful functions to refresh the token and look at its expiry time. Commenting code means Python ignores the section within the comment. So depending on which type of authentication you want to use, remove the #. Below we have uncommented basic authentication only. Commented sections appear in grey
 
 ```python
 ENV = 'creds.env'
