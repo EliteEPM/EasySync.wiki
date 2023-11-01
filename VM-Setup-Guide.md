@@ -53,3 +53,6 @@ Input yes if the details are correct. Entering no will take you back to the sele
 ```
 This means the credentials input are valid and we are able to generate the token for Anaplan login. Setup additional methods if required. If credentials expire, this script can be run again to update the environment.  
 The VM setup is now complete!
+
+### Next steps
+Refer the `run.py` file and make edits to the file to suit your requirement. Alternatively create your own script using the functions in the `anaplan` library
