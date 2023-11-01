@@ -34,7 +34,7 @@ A library named as `anaplan` containing objects to login to Anaplan and create c
 
 in this wiki, we cover the following setup guides:
 
-[Anaplan Setup](https://github.com/EliteEPM/EasySync/wiki/A.-Anaplan-Setup)
-[VM Setup](https://github.com/EliteEPM/EasySync/wiki/B.-VM-Setup-Guide)
-[Understanding `run.py`](https://github.com/EliteEPM/EasySync/wiki/C.-Understanding-the-run.py-script)
-[Script Persistence](https://github.com/EliteEPM/EasySync/wiki/D.-Script-Persistence)
+1. [Anaplan Setup](https://github.com/EliteEPM/EasySync/wiki/A.-Anaplan-Setup)
+1. [VM Setup](https://github.com/EliteEPM/EasySync/wiki/B.-VM-Setup-Guide)
+1. [Understanding `run.py`](https://github.com/EliteEPM/EasySync/wiki/C.-Understanding-the-run.py-script)
+1. [Script Persistence](https://github.com/EliteEPM/EasySync/wiki/D.-Script-Persistence)
