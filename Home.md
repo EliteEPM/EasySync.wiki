@@ -25,6 +25,9 @@ EasySync is a Free and Open Source software (under the MIT License) by Elite EPM
 ### Who should use this?
 If your Anaplan project requires that integrations be run on demand to Anaplan and you are unable to use Anaplan CloudWorks. Python and terminal/command prompt basic knowledge is a must. Also you need to know how to use APIs and to write API calls in Python, to pull in files from customer data sources
 
+### What does this repository contain
+A library named as `anaplan` containing objects to login to Anaplan and create connections to models. It can run several transactional and bulk APIs required for integrations. Also included are a couple of python scripts to prepare the credentials for logging in (stored locally) and a file named `run.py` containing the template used in the example. There is also a CSV file named as core_file.csv containing some sample data
+
 ***
 
 ## Setup guides
