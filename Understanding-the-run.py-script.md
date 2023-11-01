@@ -3,6 +3,10 @@
 If you are not too familiar with Python code, this section should help you out! After reading this, you should be more comfortable making edits to the script and achieve the functionality you need. [Click to go to the script](https://github.com/EliteEPM/EasySync/blob/main/run.py)
 
 #### Imports
+
+
+We use the `sleep` module to sleep the script and create an artificial pause. `datetime` is used to refresh token as well as to get the integration run time. `os` is required to manipulate files. `pandas` is an optional import, it is used here to slice files and upload only the requested rows. `dotenv` loads the environment file containing credentials to login. `anaplan` is a custom library included in this repo to easily run common Anaplan actions
+
 ```python
 from time import sleep
 from datetime import datetime
@@ -11,8 +15,6 @@ import pandas as pd
 from dotenv import load_dotenv
 from anaplan import AnaplanAuth, AnaplanModel
 ```
-
-We use the `sleep` module to sleep the script and create an artificial pause. `datetime` is used to refresh token as well as to get the integration run time. `os` is required to manipulate files. `pandas` is an optional import, it is used here to slice files and upload only the requested rows. `dotenv` loads the environment file containing credentials to login. `anaplan` is a custom library included in this repo to easily run common Anaplan actions
 
 #### Login object
 
